@@ -1,0 +1,10 @@
+body {
+  background: black;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+input {
+  width: 60px;
+  margin-left: 5px;
+}
